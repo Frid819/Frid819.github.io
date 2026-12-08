@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Midterm study guides for World History, Chemistry and Jewish Thought, each with a 2-hour review, practice tests, flashcards and a mock midterm.">
+<meta name="description" content="Study guides for World History, Chemistry, Jewish Thought and Hebrew, each with a 2-hour review, practice tests, flashcards and a mock midterm.">
 <title>Midterm Study Guides</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,7 +13,7 @@
 :root{
   --paper:#F4F6F9; --card:#FFFFFF; --ink:#141C2E; --muted:#596379; --line:#D8DEE8; --tint:#E8EDFB;
   --marker:#1C3BD4; --redpen:#D3263A;
-  --c-wh:#B4561A; --c-chem:#1C8048; --c-jt:#1C3BD4;
+  --c-wh:#B4561A; --c-chem:#1C8048; --c-jt:#1C3BD4; --c-heb:#8A3FC0;
   --f-display:"Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
   --f-body:"Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
   --f-mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
@@ -21,10 +21,10 @@
 }
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
-  --marker:#8AA1FF; --redpen:#FF7185; --c-wh:#F29A5C; --c-chem:#5FD093; --c-jt:#8AA1FF; color-scheme:dark }}
+  --marker:#8AA1FF; --redpen:#FF7185; --c-wh:#F29A5C; --c-chem:#5FD093; --c-jt:#8AA1FF; --c-heb:#C79BF2; color-scheme:dark }}
 :root[data-theme="dark"]{
   --paper:#0E131E; --card:#161D2B; --ink:#E5E9F1; --muted:#9BA5B9; --line:#2A3448; --tint:#1A2442;
-  --marker:#8AA1FF; --redpen:#FF7185; --c-wh:#F29A5C; --c-chem:#5FD093; --c-jt:#8AA1FF; color-scheme:dark }
+  --marker:#8AA1FF; --redpen:#FF7185; --c-wh:#F29A5C; --c-chem:#5FD093; --c-jt:#8AA1FF; --c-heb:#C79BF2; color-scheme:dark }
 
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;margin:0}
@@ -48,7 +48,7 @@ p{margin:0}
 .class .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .class .tags span{font:600 12px var(--f-mono);color:var(--c);border:1px solid color-mix(in srgb, var(--c) 40%, transparent);border-radius:999px;padding:2px 9px}
 .class .go{font:800 15px var(--f-body);color:var(--c);white-space:nowrap}
-.wh{--c:var(--c-wh)} .chem{--c:var(--c-chem)} .jt{--c:var(--c-jt)}
+.wh{--c:var(--c-wh)} .chem{--c:var(--c-chem)} .jt{--c:var(--c-jt)} .heb{--c:var(--c-heb)}
 
 .inside{background:var(--tint);border-radius:12px;padding:18px 20px}
 .inside ol{margin:8px 0 0;padding-left:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 24px}
@@ -71,7 +71,7 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
   <header style="display:flex;flex-direction:column;gap:12px">
     <span class="eyebrow">Midterms · December 2026</span>
     <h1>Midterm study guides</h1>
-    <p class="lede">Pick a class. Each guide has a 2-hour review with a timer, a pre-test, the full study guide, flashcards, a post-test and a mock midterm.</p>
+    <p class="lede">Pick a class. The midterm guides each have a 2-hour review with a timer, a pre-test, the full study guide, flashcards, a post-test and a mock midterm. The Hebrew guide has vocabulary, flashcards and a practice test.</p>
   </header>
 
   <nav class="classes" aria-label="Classes">
@@ -102,10 +102,19 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
       </div>
       <span class="go">Open guide →</span>
     </a>
+    <a class="class heb" href="https://frid819.github.io/hebrew-study-guide/">
+      <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20.5l1.5-4.8A8 8 0 1 1 21 12z"/><path d="M9 9.5h6M12 9.5v5"/></svg></div>
+      <div>
+        <h2>Hebrew</h2>
+        <p class="what"><span lang="he" dir="rtl">ירושלים עיר לכולם</span> (page 106) and <span lang="he" dir="rtl">הפתעה</span> (page 130): vocabulary, answers to memorize, matching and a practice test.</p>
+        <div class="tags"><span>Page 106</span><span>Page 130</span><span>Flashcards</span></div>
+      </div>
+      <span class="go">Open guide →</span>
+    </a>
   </nav>
 
   <section class="inside">
-    <span class="eyebrow">Inside every guide</span>
+    <span class="eyebrow">Inside every midterm guide</span>
     <ol>
       <li><b>2-hour review</b>: the night-before plan, with a timer</li>
       <li><b>Pre-test</b>: find your weak topics</li>
